@@ -1,6 +1,6 @@
 cask "browsey" do
-  version "3.6.0"
-  sha256 "0bad1e992e727b4ca362258ce6c16593bef7f538114c83c40f74e7d077f4540d"
+  version "3.6.5"
+  sha256 "a76273270d31975e55b8c81c818d3d1998b8de2c41a9dfa801f924b40174953a"
 
   url "https://github.com/mdemirhan/browsey/releases/download/v#{version}/Browsey-arm64.dmg"
   name "Browsey"
